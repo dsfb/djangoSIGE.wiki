@@ -1,0 +1,8 @@
+- libffi-dev
+- libjpeg62-turbo-dev
+- python3-dev
+- gcc
+- dpkg-dev
+- zlib1g
+- zlib1g-dev
+- Rust 1.56.0 or higher.
