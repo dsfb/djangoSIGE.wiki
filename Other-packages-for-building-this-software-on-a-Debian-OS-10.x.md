@@ -5,4 +5,6 @@
 - dpkg-dev
 - zlib1g
 - zlib1g-dev
-- Rust 1.56.0 or higher.
+- Rust 1.56.0 or higher
+- pkg-config
+- libssl-dev.
